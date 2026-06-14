@@ -1,0 +1,159 @@
+/* Premium styling for Loan Approval System */
+
+/* Importing clean modern font */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+body, [class*="css-"] {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+}
+
+/* Card layout container */
+.premium-card {
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.03), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.premium-card:hover {
+    box-shadow: 0 10px 15px -3px rgba(15, 76, 129, 0.08), 0 4px 6px -2px rgba(15, 76, 129, 0.04);
+    transform: translateY(-2px);
+}
+
+/* Success Card (Approved) */
+.approved-card {
+    background-color: #F0FDF4;
+    border: 2px solid #22C55E;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    color: #14532D;
+    animation: slideIn 0.5s ease-out;
+}
+
+.approved-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #15803D;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Danger Card (Rejected) */
+.rejected-card {
+    background-color: #FEF2F2;
+    border: 2px solid #EF4444;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    color: #7F1D1D;
+    animation: slideIn 0.5s ease-out;
+}
+
+.rejected-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #B91C1C;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* KPI Statistics cards */
+.kpi-container {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.kpi-card {
+    flex: 1;
+    background: #FFFFFF;
+    border-left: 5px solid #0F4C81;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.03);
+    border-top: 1px solid #F1F5F9;
+    border-right: 1px solid #F1F5F9;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.kpi-card.green {
+    border-left: 5px solid #2E8B57;
+}
+
+.kpi-card.gold {
+    border-left: 5px solid #FFD166;
+}
+
+.kpi-title {
+    font-size: 14px;
+    color: #64748B;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+}
+
+.kpi-value {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1E293B;
+}
+
+/* Sidebar Styling */
+[data-testid="stSidebar"] {
+    background-color: #FFFFFF !important;
+    border-right: 1px solid #E2E8F0;
+}
+
+[data-testid="stSidebar"] h1, [data-testid="stSidebar"] h2 {
+    color: #0F4C81 !important;
+}
+
+/* Animations */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Form section heading style */
+.section-header {
+    border-bottom: 2px solid #F1F5F9;
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+    color: #0F4C81;
+    font-weight: 700;
+}
+
+/* Custom badges */
+.badge {
+    display: inline-block;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 9999px;
+    margin-right: 6px;
+}
+
+.badge-blue {
+    background-color: #EFF6FF;
+    color: #1D4ED8;
+}
+
+.badge-green {
+    background-color: #ECFDF5;
+    color: #047857;
+}

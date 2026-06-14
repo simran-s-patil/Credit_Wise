@@ -1,0 +1,19 @@
+# Python virtual environment
+venv/
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python compiled cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Streamlit config local changes (optional, but let's push config.toml for deployment)
+# .streamlit/
+
+# OS metadata files
+.DS_Store
+Thumbs.db
